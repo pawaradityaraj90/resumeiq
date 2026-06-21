@@ -163,8 +163,8 @@ export default function ResumeBuilder() {
         {/* ✅ REQUIRED NAME + EMAIL DISPLAY */}
         <div style={styles.userInfo}>
           <h3>Your Details</h3>
-          <p><b>Name:</b> Aditya Pawar</p>
-          <p><b>Email:</b> aditya@email.com</p>
+          <p><b>Name:</b> Aditya Shivaji Pawar</p>
+          <p><b>Email:</b> Pawaradityaraj90@email.com</p>
         </div>
 
         <div ref={resumeRef} style={{ ...styles.card, ...templateStyles[template] }}>
